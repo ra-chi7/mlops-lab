@@ -1,0 +1,8 @@
+mlops_env/
+ml_exp4/
+ml_exp5/
+__pycache__/
+.pytest_cache/
+mlruns/
+.env
+*.log
